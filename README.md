@@ -13,13 +13,14 @@
 
 | 릴리스 | 파일 | 로더 버전 | 고를 수 있는 모드 수 |
 |---|---|---|---|
-| YellowGomMa 1.21.1 | `YellowGomMa 1.21.1 Fabric 통합모드.exe` | Fabric Loader 0.20.1 | 21,076 |
-| | `YellowGomMa 1.21.1 NeoForge 통합모드.exe` | NeoForge 21.1.268 | 23,592 |
-| | `YellowGomMa 1.21.1 Forge 통합모드.exe` | Forge 52.1.22 | 5,926 |
-| YellowGomMa 1.21.11 | `YellowGomMa 1.21.11 Fabric 통합모드.exe` | Fabric Loader 0.20.1 | 19,137 |
-| | `YellowGomMa 1.21.11 NeoForge 통합모드.exe` | NeoForge 21.11.48 | 9,037 |
-| | `YellowGomMa 1.21.11 Forge 통합모드.exe` | Forge 61.2.6 | 4,943 |
+| YellowGomMa 1.21.1 | `YellowGomMa.1.21.1.Fabric.exe` | Fabric Loader 0.20.1 | 21,076 |
+| | `YellowGomMa.1.21.1.NeoForge.exe` | NeoForge 21.1.268 | 23,592 |
+| | `YellowGomMa.1.21.1.Forge.exe` | Forge 52.1.22 | 5,926 |
+| YellowGomMa 1.21.11 | `YellowGomMa.1.21.11.Fabric.exe` | Fabric Loader 0.20.1 | 19,137 |
+| | `YellowGomMa.1.21.11.NeoForge.exe` | NeoForge 21.11.48 | 9,037 |
+| | `YellowGomMa.1.21.11.Forge.exe` | Forge 61.2.6 | 4,943 |
 
+깃허브가 파일 이름의 한글·띄어쓰기를 바꿔서, 받은 파일 이름은 `YellowGomMa.<버전>.<로더>.exe` 입니다(내용은 같음).
 exe 하나만 있으면 어느 폴더에서든 실행됩니다. 따로 설치할 필요는 없습니다.
 
 ## 쓰는 법
