@@ -9,7 +9,7 @@
 
 ## 다운로드
 
-오른쪽 **[Releases](../../releases)** 에서 마인크래프트 버전에 맞는 릴리스를 열고, 쓰는 로더의 exe 하나를 받으세요.
+오른쪽 **[Releases](https://github.com/YellowBear7204/YellowGomMa_MC_Mods/releases)** 에서 마인크래프트 버전에 맞는 릴리스를 열고, 쓰는 로더의 exe 하나를 받으세요.
 
 | 릴리스 | 파일 | 로더 버전 | 고를 수 있는 모드 수 |
 |---|---|---|---|
