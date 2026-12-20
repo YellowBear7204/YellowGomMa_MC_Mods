@@ -1,0 +1,4 @@
+# 릴리스 설명 초안은 저장소에 올리지 않음 (Releases 화면에 붙여 넣는 용도)
+release_*.md
+*.exe
+*.zip
